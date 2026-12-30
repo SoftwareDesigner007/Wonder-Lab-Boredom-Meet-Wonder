@@ -13,7 +13,7 @@ A tiny, feel-good interactive playground built for chill breaks. Whenever you're
 
 - **Instant stress & boredom relief** — tactile 3D toys, bouncy physics, glowing feedback, and crisp musical chimes.
 - **Zero setup, works anywhere** — pure HTML/CSS/JS with no React, no build tools, and no backend.
-- **Saves your progress automatically** — remembers your theme, vibe, sound setting, Boredom Score, X & 0 scoreboard, heart count, and favourite heart colour in `localStorage`.
+- **Saves your progress automatically** — remembers your theme , vibe, sound setting, Boredom Score, X & 0 scoreboard, heart counts, and favourite heart colour in `localStorage`.
 - **Two-colour studio aesthetic** — sleek **Sunset Ember + Electric Violet** theme (10 calibrated shades) with instant **Light & Dark Mode** circular wipe transitions.
 - **Custom dual-theme branding** — swaps smoothly between the Light and Dark 3D glass **Boldmasterpiece** logos.
 - **Accessible & battery-friendly** — keyboard controls, screen-reader labels, strict no-select dragging, and `prefers-reduced-motion` support.
